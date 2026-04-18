@@ -1,0 +1,169 @@
+*{
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none !important;
+  font-family: "Poppins", sans-serif;
+  color: #000 !important;
+}
+.btn{
+  background-color: rgba(0, 0, 255, 0.756);
+  color: #fff !important;
+  padding: 10px 20px;
+  transition: .4s !important;
+}
+.btn:hover{
+  color: #000 !important;
+}
+ h2{
+  font-size: 46px;
+  font-weight: 600;
+}
+.card .btn:hover{
+  color: #fff !important;
+}
+.card{
+  border: none;
+  box-shadow: 1px 1px 4px #000;
+}
+
+/* Navbar part start */
+nav{
+  padding: 20px;
+  background-color: #fff;
+}
+.nav-main{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo img{
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+}
+nav ul{
+  display: flex;
+  gap: 50px;
+  font-size: 18px;
+}
+nav ul li a:hover{
+  color: rgb(42, 81, 165) !important;
+}
+/* Navbar part end */
+
+
+/* Banner part start */
+.banner{
+  padding: 50px 0;
+}
+.banner-main{
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+.banner-special{
+  color: brown !important;
+}
+
+.banner p{
+  padding-top: 20px;
+  font-size: 18px;
+  font-weight: 500;
+
+}
+.banner-img img{
+  width: 100%;
+}
+
+/* Banner part end */
+
+
+/* Course part start */
+.course{
+  padding: 50px 0;
+}
+.course h2{
+  text-align: center;
+}
+.course-main{
+  margin-top: 50px;
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+}
+/* Course part end */
+
+
+/* Student part start */
+.student{
+  padding: 50px 0;
+}
+.student h2{
+  text-align: center;
+}
+.student-main{
+  margin-top: 50px;
+  display: flex;
+  row-gap: 30px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.student-main .card{
+  width: 30%;
+}
+/* Student part end */
+
+
+/* About part start */
+.about{
+  padding: 50px 0;
+  display: none;
+}
+.about h2{
+  text-align: center;
+}
+.staff{
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+.about-content{
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin: 50px 0;
+}
+
+.about-content img{
+  width: 100%;
+}
+.about-content p{
+  font-size: 18px;
+}
+
+/* About part end */
+
+
+/* Contact part end */
+.contact{
+  padding: 50px 0;
+}
+form{
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+}
+input{
+  padding: 5px 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+label{
+  font-size: 24px;
+  font-weight: 600;
+  
+}
+/* Contact part end */
