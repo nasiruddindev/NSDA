@@ -28,32 +28,18 @@
 }
 
 /* Navbar part start */
-nav{
-  padding: 20px;
-  background-color: #fff;
-}
-.nav-main{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.logo img{
+
+.navbar img{
   height: 80px;
   width: 80px;
   border-radius: 50%;
 }
-nav ul{
-  display: flex;
-  gap: 50px;
-  font-size: 18px;
-}
-nav ul li a:hover{
-  color: rgb(42, 81, 165) !important;
-}
 /* Navbar part end */
 
 
-/* Banner part start */
+
+/* banner part start */
+
 .banner{
   padding: 50px 0;
 }
@@ -75,11 +61,9 @@ nav ul li a:hover{
 .banner-img img{
   width: 100%;
 }
+/* banner part end */
 
-/* Banner part end */
-
-
-/* Course part start */
+/* course part start */
 .course{
   padding: 50px 0;
 }
@@ -92,78 +76,27 @@ nav ul li a:hover{
   gap: 30px;
   justify-content: space-between;
 }
-/* Course part end */
+/* course part end */
 
 
-/* Student part start */
+/* student part start */
 .student{
   padding: 50px 0;
 }
 .student h2{
   text-align: center;
+  padding-bottom: 20px;
 }
-.student-main{
-  margin-top: 50px;
-  display: flex;
-  row-gap: 30px;
-  justify-content: space-between;
-  flex-wrap: wrap;
+.student img{
+  width: 100%;
 }
-.student-main .card{
-  width: 30%;
-}
-/* Student part end */
+/* student part end */
 
-
-/* About part start */
-.about{
-  padding: 50px 0;
-  display: none;
-}
-.about h2{
-  text-align: center;
-}
+/* staff part start */
 .staff{
   margin-top: 50px;
   display: flex;
   justify-content: space-between;
   gap: 30px;
 }
-.about-content{
-  display: flex;
-  align-items: center;
-  gap: 50px;
-  margin: 50px 0;
-}
-
-.about-content img{
-  width: 100%;
-}
-.about-content p{
-  font-size: 18px;
-}
-
-/* About part end */
-
-
-/* Contact part end */
-.contact{
-  padding: 50px 0;
-}
-form{
-  width: 80%;
-  display: flex;
-  flex-direction: column;
-}
-input{
-  padding: 5px 10px;
-  border-radius: 8px;
-  margin-top: 10px;
-  margin-bottom: 20px;
-}
-label{
-  font-size: 24px;
-  font-weight: 600;
-  
-}
-/* Contact part end */
+/* staff part end */

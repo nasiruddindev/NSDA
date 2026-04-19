@@ -1,7 +1,6 @@
-let about=document.querySelector(".about")
-let show=document.querySelector(".show")
+let btn=document.querySelector(".submit")
 
-
-show.addEventListener("click",()=>{
-  about.style.display="block"
-})
+btn.addEventListener("click",(e)=>[
+  e.preventDefault(),
+  confirm("Are you Sure")
+])
